@@ -50,8 +50,8 @@ Built with a clean, modular architecture separating **models**, **services**, **
       3. Search Product
       4. Update Product
       5. Delete Product
-      6. Exit
-      7. Manage Stock Alerts
+      6. Manage Stock Alerts
+      7. Exit
     --------------------------------------------
     Enter choice:
 
